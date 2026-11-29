@@ -32,6 +32,7 @@ my leetcode practice solution
 | [1929-concatenation-of-array](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2239-find-closest-number-to-zero](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/2239-find-closest-number-to-zero/) | Easy |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -66,6 +67,7 @@ my leetcode practice solution
 | [0162-find-peak-element](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/0162-find-peak-element/) | Medium |
 | [0704-binary-search](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -109,6 +111,7 @@ my leetcode practice solution
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/1748-sum-of-unique-elements/) | Easy |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 ## Math
 | Problem Name | Difficulty |
