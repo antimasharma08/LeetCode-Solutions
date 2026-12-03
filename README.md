@@ -8,6 +8,7 @@ my leetcode practice solution
 | ------- | ------- |
 | [0001-two-sum](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
 | [0035-search-insert-position](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
+| [0055-jump-game](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/0055-jump-game/) | Medium |
 | [0088-merge-sorted-array](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0118-pascals-triangle](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/0118-pascals-triangle/) | Easy |
 | [0136-single-number](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/0136-single-number/) | Easy |
@@ -141,6 +142,7 @@ my leetcode practice solution
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0055-jump-game](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/0055-jump-game/) | Medium |
 | [0605-can-place-flowers](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/0605-can-place-flowers/) | Easy |
 | [1221-split-a-string-in-balanced-strings](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 ## Floyd's Cycle Finding Algorithm
@@ -179,6 +181,7 @@ my leetcode practice solution
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0055-jump-game](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/0055-jump-game/) | Medium |
 | [0118-pascals-triangle](https://github.com/antimasharma08/LeetCode-Solutions/tree/main/0118-pascals-triangle/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
